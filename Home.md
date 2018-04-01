@@ -7,7 +7,7 @@
 * 1 x Arduino Uno ([https://ru.aliexpress.com...](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20180309100500&SearchText=arduino+uno+r3))
 * 1 x Тактовая кнопка
 
-2. Видео на YouTube: [![](https://github.com/dbprof/cube-led-rgb/blob/master/1.jpg)](https://youtu.be/1JFT78T_hqk)
+2. Видео на YouTube: [![](https://github.com/dbprof/cube-led-rgb/blob/master/1.jpg)](https://youtu.be/5_F8V82O604)
 3. Схема подключения для проверки работоспособности на макетной плате:
 ![Схема подключения](https://github.com/dbprof/cube-led-rgb/blob/master/3.png)
 4. Набор светодиодного куба 4х4х4 RGB:
