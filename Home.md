@@ -9,4 +9,6 @@
 
 2. Видео на YouTube: [https://youtu.be/1JFT78T_hqk](https://youtu.be/1JFT78T_hqk)
 3. Схема подключения для проверки работоспособности на макетной плате:
-![Схема подключения](https://github.com/dbprof/cube-led-rgb/blob/master/1.jpg)
+![Схема подключения](https://github.com/dbprof/cube-led-rgb/blob/master/3.png)
+4. Набор светодиодного куба 4х4х4 RGB:
+![Изображение набора для сборки](https://github.com/dbprof/cube-led-rgb/blob/master/2.jpg)
