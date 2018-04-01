@@ -1,5 +1,6 @@
 # RGB LED CUBE 4x4x4 WITH LIHGT-MUSIC FUNCTION
 [![Видео](https://github.com/dbprof/cube-led-rgb/blob/master/screen.png)](https://youtu.be/5_F8V82O604)
+
 Макет светомузыки из набора светодиодного куба под управлением Arduino. На входе звук с микрофонного модуля. На выходе световая индикация куба в зависимости от громкости звука.
 1. В наличии для прототипирования и проверки работоспособности:
 * 1 x Микрофонный модуль от RobotDyn ([https://ru.aliexpress.com...](https://ru.aliexpress.com/wholesale?catId=0&initiative_id=SB_20180401100916&SearchText=robotdyn+%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D1%84%D0%BE%D0%BD))
